@@ -1,0 +1,16 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background: -moz-linear-gradient(to bottom #2e0101, #e70505);
+    color: #e70505;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+infografia{
+    text-align: center;
+    background-color: rgba(255, 255, 255, 255);
+    
+}
